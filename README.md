@@ -1,4 +1,4 @@
-# GenAI for Good Challenge: Cities Edition — Phase 1 Technical Assessment (Zindi)
+# GenAI for Good: Cities Edition (Zindi) — RAG question-answering over city documents with a single ≤3B open model
 
 - Competition: https://zindi.world/competitions/GenAI-for-Good-Challenge
 - Closes: 13 Dec 2026, 23:59 EST. Prize: up to $40,000.
@@ -8,8 +8,8 @@
 
 ## Layout
 - `data/` — Zindi downloads (train/test/sample, AllowedDatasets.csv, SourceManifest.csv, source docs). Not yet downloaded.
-- `research/` — research reports (to be added as they land).
-- `src/` — RAG + generation pipeline (to be built after research).
+- `research/` — research reports: rules/scoring/data, model + RAG design, winning approaches, data analysis, and submission-2 diagnosis.
+- `src/` — RAG + generation pipeline: `extract.py` (document extraction), `build_contexts.py` (retrieval contexts), `build_submission.py` (submission builder), `colab_run.py` (Colab runner).
 - `submissions/` — validated submission CSVs + submission log.
 - `notes.md` — running log.
 
